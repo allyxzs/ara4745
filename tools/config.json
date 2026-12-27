@@ -1,0 +1,33 @@
+{
+ "n": 4745,
+ "name": "Children's Theatre Planner",
+ "function": "Local children's theatre planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#f1fa8c",
+ "layout": "spotlight",
+ "port": 47450,
+ "defaults": [
+  38.0,
+  9.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned children's shows",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 20 l9 20 22 2 -16 15 5 22 -20 -12 -20 12 5 -22 -16 -15 22 -2 Z\" fill=\"none\" stroke=\"#f1fa8c\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"52\" cy=\"54\" r=\"3.5\" fill=\"#f1fa8c\"/><circle cx=\"68\" cy=\"54\" r=\"3.5\" fill=\"#f1fa8c\"/></svg>"
+}
